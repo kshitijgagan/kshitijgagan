@@ -1,14 +1,26 @@
 # Gagan Kshitij
 
-Founder at **ProperLaunch**: paid ads, funnels and automation for vacation-rental / short-term-rental property managers.
+I work at **ProperLaunch**, where I am responsible for all paid ads. I also build funnels and automation for vacation-rental and short-term-rental property managers.
+
+### Role
+- Responsible for everything paid ads.
+- I manage a team of 10 AI agents that work semi-autonomously with me on day-to-day Meta and Google Ads campaign management.
+
+### Highlights
+- Built an agent that handles AEO using Google's latest practices. In two months it has already produced 2 leads, both of which converted.
+- Built **AdsBible**, a system that automatically generates static creatives from learnings on past published Meta creatives, with 99% accuracy. Statics use a plate compositor: AI makes a text-free photo, then code typesets the approved copy and logo in brand fonts, with client templates for each brand and a batch method that iterates last fortnight's winners. It also covers brand books, competitor ad research and KPI review.
+- Built a video editing workflow that covers 60% of the videos the video editor edits (up to 80% difficulty) and cuts editing time by up to 80%.
+- Built **BrandVoice** to support the clients I handle. Each brand gets its own skills: copywriting, video editing, video scripting, and everything else a brand needs. It is built to scale: every time the AI uses it and gets feedback, it updates itself automatically for each team member.
 
 ### What I'm building
-- **Ads Bible**: brand books, AI static and video ad generation, competitor ad research and KPI review. Statics use a plate compositor: AI makes a text-free photo, code typesets the approved copy and logo in brand fonts, now with client templates for each brand and a batch method that iterates last fortnight's winners.
 - **Meta & Google ads ops**: ad-copy skills, a Paid Ads SOP (signed, live, daily optimisation), dated ad-naming checks, a pre-launch copy lint (fresh 3/3/3 copy per ad, banned terms, right ad set and form per offer), a launch planner and a Custom Audience builder.
-- **Video scripts**: a founder-voice script skill with a linter that catches AI tells, dashes and banned offer names in full scripts, hooks and Stories cuts.
+- **Video scripts**: a brand-voice script skill with a linter that catches AI tells, dashes and banned offer names in full scripts, hooks and Stories cuts.
 - **Funnels**: offer funnels on GHL and a React event funnel for DARM 2026, with a read-only GTM audit that confirms only real bookings count as conversions.
 - **Reporting automation**: nightly lead and booking dashboards, CRM-import filters, and a month-over-month builder for monthly client reports.
 - **Brand content**: on-brand decks, onboarding decks and plan documents with built-in checks.
 - **AI chief-of-staff team**: Grok Bot agents that prep work from ClickUp, meetings and email.
 
-Most work lives in private repos. Updated 3 Dec 2026.
+### Goal
+Reach $100k MRR from paid ads, and build a fully autonomous organic system that brings in at least 5 SQL leads every month, consistently, by next year.
+
+Most work lives in private repos. Updated 4 Dec 2026.
