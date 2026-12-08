@@ -16,6 +16,7 @@ I work at **ProperLaunch**, where I am responsible for all paid ads. I also buil
 - **Meta & Google ads ops**: ad-copy skills, a Paid Ads SOP (signed, live, daily optimisation), dated ad-naming checks, a pre-launch copy lint (fresh 3/3/3 copy per ad, banned terms, right ad set and form per offer), a launch planner and a Custom Audience builder.
 - **Competitor research**: a repeatable local process for every new client: the top 15 organic property managers in their market, each checked in the Meta Ad Library and the Google Ads Transparency Center, built into the Ads Bible and the Paid Ads SOP.
 - **Creative rules**: real photos plus typeset words, real logos only, and no fake device or chat mock-ups.
+- **One Ads Bible playbook**: every standing ad rule in a single PRACTICES file, with the creative engine, QC and weekly KPI review kept in sync for my Claude and my agents.
 - **Video scripts**: a brand-voice script skill with a linter that catches AI tells, dashes and banned offer names in full scripts, hooks and Stories cuts.
 - **Funnels & CRM automation**: offer funnels on GHL and a React event funnel for DARM 2026, a read-only GTM audit that confirms only real bookings count as conversions, and a pre-launch lint for GHL texts and emails (blank fields, wrong-day reminders, false confirmations). Every workflow is tested on me before it goes live.
 - **Reporting automation**: nightly lead and booking dashboards, CRM-import filters, and a month-over-month builder for monthly client reports.
@@ -25,4 +26,4 @@ I work at **ProperLaunch**, where I am responsible for all paid ads. I also buil
 ### Goal
 Reach $100k MRR from paid ads, and build a fully autonomous organic system that brings in at least 5 SQL leads every month, consistently, by next year.
 
-Most work lives in private repos. Updated 7 Dec 2026.
+Most work lives in private repos. Updated 8 Dec 2026.
