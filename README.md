@@ -21,7 +21,7 @@ I work at **ProperLaunch**, where I am responsible for all paid ads. I also buil
 - **Funnels & CRM automation**: offer funnels on GHL and a React event funnel for DARM 2026, a read-only GTM audit that confirms only real bookings count as conversions, and a pre-launch lint for GHL texts and emails (blank fields, wrong-day reminders, false confirmations). Every workflow is tested on me before it goes live.
 - **Reporting automation**: nightly lead and booking dashboards, CRM-import filters, and a month-over-month builder for monthly client reports.
 - **Brand content**: on-brand decks, onboarding decks and plan documents with built-in checks.
-- **AI chief-of-staff team**: Grok Bot agents that prep work from ClickUp, meetings and email.
+- **AI chief-of-staff team**: Grok Bot agents that prep work from ClickUp, meetings and email, plus a pre-push safety scan so no secrets or client lead data ever reach a repo or handoff.
 
 ### Goal
 Reach $100k MRR from paid ads, and build a fully autonomous organic system that brings in at least 5 SQL leads every month, consistently, by next year.
