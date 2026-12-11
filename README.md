@@ -13,7 +13,7 @@ I work at **ProperLaunch**, where I am responsible for all paid ads. I also buil
 - Built **BrandVoice** to support the clients I handle. Each brand gets its own skills: copywriting, video editing, video scripting, and everything else a brand needs. It is built to scale: every time the AI uses it and gets feedback, it updates itself automatically for each team member.
 
 ### What I'm building
-- **Meta & Google ads ops**: ad-copy skills, a Paid Ads SOP (signed, live, daily optimisation), dated ad-naming checks, a pre-launch copy lint (fresh 3/3/3 copy per ad, banned terms, right ad set and form per offer), a launch planner and a Custom Audience builder.
+- **Meta & Google ads ops**: ad-copy skills, a Paid Ads SOP (signed, live, daily optimisation), dated ad-naming checks, a pre-launch copy lint (fresh 3/3/3 copy per ad, banned terms, right ad set and form per offer, and a check that city-specific versions of one ad differ only by the city name), a launch planner and a Custom Audience builder.
 - **Competitor research**: a repeatable local process for every new client: the top 15 organic property managers in their market, each checked in the Meta Ad Library and the Google Ads Transparency Center, built into the Ads Bible and the Paid Ads SOP.
 - **Creative rules**: real photos plus typeset words, real logos only, and no fake device or chat mock-ups. Creative QC now finds the stacked "PropertyGrowth.ai by ProperLaunch" logo lockup anywhere on 4:5 and 9:16 statics, so good ads are no longer flagged as missing a logo.
 - **One Ads Bible playbook**: every standing ad rule in a single PRACTICES file, with the creative engine, QC and weekly KPI review kept in sync for my Claude and my agents.
@@ -26,4 +26,4 @@ I work at **ProperLaunch**, where I am responsible for all paid ads. I also buil
 ### Goal
 Reach $100k MRR from paid ads, and build a fully autonomous organic system that brings in at least 5 SQL leads every month, consistently, by next year.
 
-Most work lives in private repos. Updated 10 Dec 2026.
+Most work lives in private repos. Updated 11 Dec 2026.
