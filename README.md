@@ -17,7 +17,7 @@ I work at **ProperLaunch**, where I am responsible for all paid ads. I also buil
 - **Competitor research**: a repeatable local process for every new client: the top 15 organic property managers in their market, each checked in the Meta Ad Library and the Google Ads Transparency Center, built into the Ads Bible and the Paid Ads SOP.
 - **Creative rules**: real photos plus typeset words, real logos only, and no fake device or chat mock-ups. Creative QC now finds the stacked "PropertyGrowth.ai by ProperLaunch" logo lockup anywhere on 4:5 and 9:16 statics, so good ads are no longer flagged as missing a logo.
 - **One Ads Bible playbook**: every standing ad rule in a single PRACTICES file, with the creative engine, QC and weekly KPI review kept in sync for my Claude and my agents.
-- **Video scripts**: a brand-voice script skill with a linter that catches AI tells, dashes and banned offer names in full scripts, hooks and Stories cuts.
+- **Video scripts**: a brand-voice script skill with a linter that catches AI tells, dashes and banned offer names in full scripts, hooks and Stories cuts. It also fails vague scarcity lines, so every CTA says plainly what the link means.
 - **Funnels & CRM automation**: offer funnels on GHL and a React event funnel for DARM 2026, a read-only GTM audit that confirms only real bookings count as conversions, a pre-launch lint for GHL texts and emails (blank fields, wrong-day reminders, false confirmations), and a read-only blog link audit (broken internal links, orphan posts, sitemap down), and a read-only SEO crawl that compares raw and rendered HTML and probes for soft 404s. Slack lead alerts run as Zapier durable workflows with one structured ACTION NEEDED format. Every workflow is tested on me before it goes live.
 - **Reporting automation**: nightly lead and booking dashboards, CRM-import filters, a month-over-month builder for monthly client reports, and a lead-form to CRM join that counts real form leads (not the platform metric), shows who booked, and flags test and tag-only leads.
 - **Brand content**: on-brand decks, onboarding decks and plan documents with built-in checks.
@@ -26,4 +26,4 @@ I work at **ProperLaunch**, where I am responsible for all paid ads. I also buil
 ### Goal
 Reach $100k MRR from paid ads, and build a fully autonomous organic system that brings in at least 5 SQL leads every month, consistently, by next year.
 
-Most work lives in private repos. Updated 15 Dec 2026.
+Most work lives in private repos. Updated 16 Dec 2026.
